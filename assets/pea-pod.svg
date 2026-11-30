@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+  <defs>
+    <linearGradient id="podOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#84CC16"/>
+      <stop offset="52%" stop-color="#3F9A28"/>
+      <stop offset="100%" stop-color="#1E6015"/>
+    </linearGradient>
+    <linearGradient id="podInner" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#225B17"/>
+      <stop offset="100%" stop-color="#4D9E2C"/>
+    </linearGradient>
+    <radialGradient id="peaGrad" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#BEF264"/>
+      <stop offset="45%" stop-color="#65B731"/>
+      <stop offset="100%" stop-color="#2B7218"/>
+    </radialGradient>
+    <filter id="podShadow" x="-12%" y="-15%" width="124%" height="135%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#0D2E08" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+  <g filter="url(#podShadow)">
+    <!-- Back curved pod shell -->
+    <path d="M26 70 C74 118, 152 126, 214 78 C196 42, 134 32, 66 52 C46 58, 34 64, 26 70 Z" fill="url(#podInner)"/>
+    <!-- 4 glossy round green peas -->
+    <circle cx="72" cy="76" r="17" fill="url(#peaGrad)"/>
+    <circle cx="67" cy="70" r="4.5" fill="#FFFFFF" opacity="0.52"/>
+    <circle cx="107" cy="84" r="19" fill="url(#peaGrad)"/>
+    <circle cx="101" cy="77" r="5" fill="#FFFFFF" opacity="0.52"/>
+    <circle cx="144" cy="83" r="18" fill="url(#peaGrad)"/>
+    <circle cx="138" cy="76" r="4.8" fill="#FFFFFF" opacity="0.52"/>
+    <circle cx="177" cy="73" r="15" fill="url(#peaGrad)"/>
+    <circle cx="172" cy="67" r="4" fill="#FFFFFF" opacity="0.5"/>
+    <!-- Front lower pod rim -->
+    <path d="M26 70 C72 132, 158 136, 214 78 C182 106, 114 114, 46 84 C36 79, 30 74, 26 70 Z" fill="url(#podOuter)"/>
+    <!-- Stem -->
+    <path d="M26 70 C18 65, 13 55, 11 46 L17 44 C19 52, 24 60, 30 65 Z" fill="#4D9E2C"/>
+  </g>
+</svg>

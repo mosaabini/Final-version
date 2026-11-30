@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220">
+  <defs>
+    <radialGradient id="romaGrad" cx="38%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#FF7448"/>
+      <stop offset="35%" stop-color="#DC261B"/>
+      <stop offset="80%" stop-color="#A5120D"/>
+      <stop offset="100%" stop-color="#6F0906"/>
+    </radialGradient>
+    <radialGradient id="romaHighlight" cx="35%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="romaShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#350503" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#romaShadow)">
+    <!-- Elongated Roma plum tomato -->
+    <path d="M100 44 C132 44, 152 72, 152 114 C152 158, 130 194, 100 194 C70 194, 48 158, 48 114 C48 72, 68 44, 100 44 Z" fill="url(#romaGrad)"/>
+    <ellipse cx="77" cy="88" rx="16" ry="30" transform="rotate(-12 77 88)" fill="url(#romaHighlight)"/>
+    <!-- Stem calyx -->
+    <path d="M100 48 C87 38, 74 36, 63 42 C76 47, 87 51, 97 52 Z" fill="#3E8A22"/>
+    <path d="M100 48 C113 38, 126 36, 137 42 C124 47, 113 51, 103 52 Z" fill="#3E8A22"/>
+    <path d="M98 48 C92 54, 83 60, 77 67 C87 63, 95 57, 100 51 Z" fill="#2A6A17"/>
+    <path d="M102 48 C108 54, 117 60, 123 67 C113 63, 105 57, 100 51 Z" fill="#2A6A17"/>
+    <path d="M98 48 C98 35, 102 25, 109 19 L113 23 C107 29, 104 38, 103 48 Z" fill="#4E9E2E"/>
+  </g>
+</svg>

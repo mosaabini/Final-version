@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 180" width="210" height="180">
+  <defs>
+    <radialGradient id="beanWhite" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="55%" stop-color="#EFE4CA"/>
+      <stop offset="100%" stop-color="#C8B48A"/>
+    </radialGradient>
+    <filter id="beanShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#3E2D12" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+  <g filter="url(#beanShadow)">
+    <!-- Back haricot bean -->
+    <g transform="translate(88 30) rotate(22)">
+      <path d="M22 18 C48 2, 86 14, 92 42 C96 64, 74 84, 48 80 C34 78, 32 62, 22 58 C12 54, 4 32, 22 18 Z" fill="url(#beanWhite)" stroke="#D4C29A" stroke-width="1.5"/>
+      <ellipse cx="44" cy="54" rx="8" ry="3.2" transform="rotate(-14 44 54)" fill="#A89060" opacity="0.65"/>
+      <ellipse cx="52" cy="30" rx="14" ry="7" transform="rotate(14 52 30)" fill="#FFFFFF" opacity="0.72"/>
+    </g>
+    <!-- Front haricot bean -->
+    <g transform="translate(34 62) rotate(-18)">
+      <path d="M24 18 C52 2, 92 14, 98 44 C102 68, 78 88, 50 84 C36 82, 34 66, 22 61 C10 56, 4 34, 24 18 Z" fill="url(#beanWhite)" stroke="#D4C29A" stroke-width="1.5"/>
+      <ellipse cx="47" cy="56" rx="9" ry="3.5" transform="rotate(-12 47 56)" fill="#9E8554" opacity="0.7"/>
+      <ellipse cx="55" cy="31" rx="16" ry="7.5" transform="rotate(12 55 31)" fill="#FFFFFF" opacity="0.78"/>
+    </g>
+  </g>
+</svg>

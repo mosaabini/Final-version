@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <defs>
+    <radialGradient id="tomBody" cx="36%" cy="32%" r="64%">
+      <stop offset="0%" stop-color="#FF6B4A"/>
+      <stop offset="32%" stop-color="#E5281B"/>
+      <stop offset="76%" stop-color="#B9150E"/>
+      <stop offset="100%" stop-color="#7F0B07"/>
+    </radialGradient>
+    <radialGradient id="tomShine" cx="30%" cy="28%" r="35%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#FFB4A2" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#65B832"/>
+      <stop offset="100%" stop-color="#226815"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#3A0604" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+  <g filter="url(#dropShadow)">
+    <!-- Plump ribbed tomato silhouette -->
+    <path d="M110 48 C144 46, 186 67, 188 113 C190 157, 155 190, 111 190 C65 190, 32 156, 33 112 C34 67, 74 46, 110 48 Z" fill="url(#tomBody)"/>
+    <!-- Natural top dimple shading -->
+    <ellipse cx="110" cy="60" rx="28" ry="10" fill="#7D0906" opacity="0.45"/>
+    <!-- Specular gloss -->
+    <ellipse cx="82" cy="84" rx="28" ry="20" transform="rotate(-24 82 84)" fill="url(#tomShine)"/>
+    <circle cx="64" cy="108" r="5" fill="#FFFFFF" opacity="0.35"/>
+    <!-- Calyx leaves -->
+    <path d="M110 56 C96 42, 74 36, 54 44 C72 52, 86 58, 102 60 Z" fill="url(#leafGrad)"/>
+    <path d="M110 56 C125 40, 148 35, 166 44 C149 52, 133 58, 117 60 Z" fill="url(#leafGrad)"/>
+    <path d="M108 57 C95 57, 78 65, 67 78 C84 74, 98 69, 109 62 Z" fill="#2F7A1C"/>
+    <path d="M112 57 C126 57, 143 66, 154 79 C137 75, 122 69, 111 62 Z" fill="#2F7A1C"/>
+    <path d="M110 57 C108 70, 107 82, 112 91 C116 80, 116 68, 112 57 Z" fill="#3C8D24"/>
+    <!-- Stem -->
+    <path d="M108 57 C107 41, 110 28, 118 20 L124 23 C117 31, 114 43, 114 57 Z" fill="#3F7E22"/>
+  </g>
+</svg>
